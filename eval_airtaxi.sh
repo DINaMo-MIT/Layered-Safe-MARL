@@ -2,7 +2,7 @@ model_dir='trained_models/airtaxi_safety_informed'
 
 # merge sceanrio
 python scripts/eval_mpe.py \
---model_dir=${model_dir} \
+--model_dir='trained_models/airtaxi_safety_informed' \
 --dynamics_type "airtaxi" --render_episodes=1 \
 --num_agents=8 \
 --num_obstacles=0 \

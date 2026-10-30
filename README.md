@@ -30,7 +30,7 @@ Complete Installation instructions:
 ```bash
 conda create -n safemarl python=3.11
 conda activate safemarl
-git clone https://github.com/Jaroan/Safe-MARL.git
+git clone https://github.com/DINaMo-MIT/Layered-Safe-MARL.git
 cd Safe-MARL
 pip install pip==23.1.2
 pip install torch==2.2.1

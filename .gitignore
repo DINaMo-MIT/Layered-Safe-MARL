@@ -8,6 +8,7 @@ __pycache__/
 
 # custom files
 .vscode/
+trained_models/airtaxi_safety_informed/navigation_graph_safe_bayarea_merge_num_agent8_landmark0_safety_True_world_size2_seed0.mp4
 .idea/
 .DS_Store
 wandb*
